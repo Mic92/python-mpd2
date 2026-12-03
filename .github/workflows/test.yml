@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v5
-    - uses: cachix/install-nix-action@v31
+    - uses: NixOS/nix-installer-action@main
     - name: run tests
       run:
         nix develop -c tox -p auto
